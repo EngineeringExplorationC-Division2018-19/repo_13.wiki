@@ -32,5 +32,15 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 
 ![image](https://user-images.githubusercontent.com/42865536/49461015-bb4ba300-f818-11e8-9a6d-94dc2d541c7c.png)
 
-                                                     ** Fig 2**
+                                       CONCEPT 2    ** Fig 2**
+
 ![image](https://user-images.githubusercontent.com/42865536/49461142-0bc30080-f819-11e8-8e04-bc7168012239.png)
+
+
+![image](https://user-images.githubusercontent.com/42865536/49461463-c7843000-f819-11e8-97f2-29bffc32823d.png)
+                                                      
+                                      CONCEPT 3      **Fig 03**
+
+![image](https://user-images.githubusercontent.com/42865536/49461500-dc60c380-f819-11e8-9111-1e8d710c2702.png)
+
+
