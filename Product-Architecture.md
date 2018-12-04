@@ -41,6 +41,7 @@
 
 ****03. Interactions between sub system****
 
+
 01. Material Interactions : sand that flow from one sub system to another.
 
 02.Energy Interactions: energies that must be transmitted between sub systems.
