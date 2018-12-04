@@ -18,4 +18,8 @@ This Beach robot can autonomously fill a 30-square-foot area of sand with images
 
 **Materials Required**
 
+![image](https://user-images.githubusercontent.com/42865536/49452386-1e343e80-f807-11e8-9716-25393fe6bc1e.png)
+
+DC motor
+
 
