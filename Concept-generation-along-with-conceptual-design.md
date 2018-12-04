@@ -5,3 +5,5 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 ![image](https://user-images.githubusercontent.com/42865536/49459486-298e6680-f815-11e8-9770-3c0feeba7057.png)
 
 **Functional structure**
+
+![image](https://user-images.githubusercontent.com/42865536/49459753-ca7d2180-f815-11e8-80dd-74dd6f062f2e.png)
