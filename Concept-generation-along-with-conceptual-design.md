@@ -7,3 +7,6 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 **Functional structure**
 
 ![image](https://user-images.githubusercontent.com/42865536/49459753-ca7d2180-f815-11e8-80dd-74dd6f062f2e.png)
+
+
+**2.4 Outputs of the system and black box diagram**
