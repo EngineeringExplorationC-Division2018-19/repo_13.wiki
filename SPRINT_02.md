@@ -12,3 +12,5 @@ In this sprint we introduce flap mechanism which is basically works on servo mot
 ****BILL OF MATERIALS****
 
 
+![image](https://user-images.githubusercontent.com/42865536/49466453-1fc12f00-f826-11e8-8169-62c6680b3f67.png)
+
