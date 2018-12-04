@@ -8,3 +8,5 @@ In this sprint we planned for X and Y axis movement of container. first we need 
 
 ![image](https://user-images.githubusercontent.com/42865536/49464119-0ddc8d80-f820-11e8-8c2d-25e50ec5782c.png)
 
+
+****CIRCUIT DIAGRAM****
