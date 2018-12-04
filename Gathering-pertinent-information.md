@@ -1,2 +1,14 @@
 **GATHERING PERTINENT INFORMATION**
 **Existing solutions to sand drawing problem:-**
+
+![image](https://user-images.githubusercontent.com/42865536/49451221-b54bc700-f804-11e8-9815-7a2158b536d0.png)
+
+
+![image](https://user-images.githubusercontent.com/42865536/49451245-c399e300-f804-11e8-9dd1-8ab7c68e20c0.png)
+
+This Beach robot can autonomously fill a 30-square-foot area of sand with images from the "Lion King" or "Finding Nemo" in under 10 minutes. Seven servo motors allow the robot to deploy the prongs of its rake in different configurations, creating varied brush strokes that range from two to 15 inches wide. Bulbous balloon wheels make it possible for the 'robot to traverse all types of sand while leaving no tracks that would mark the drawing.
+
+**Parts used as an electronic component**
+
+
+
