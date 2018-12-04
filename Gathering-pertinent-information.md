@@ -10,5 +10,11 @@ This Beach robot can autonomously fill a 30-square-foot area of sand with images
 
 **Parts used as an electronic component**
 
+![image](https://user-images.githubusercontent.com/42865536/49451660-b16c7480-f805-11e8-94aa-f0274a518f79.png)
+
+**Parts used as mechanical components**
+
+
+
 
 
