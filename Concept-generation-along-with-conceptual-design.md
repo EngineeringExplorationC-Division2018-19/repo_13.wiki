@@ -26,7 +26,7 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 
 ![image](https://user-images.githubusercontent.com/42865536/49460711-02856400-f818-11e8-8600-5e839c9a0497.png)
 
-                                                     **Fig 1**
+                                          **Fig 1**
 
 **Concept 1** is robot which runs on Bluetooth , movement of the robot can be done by DC motor , and the robot stores the sand and designs when the command is given for flowing of sand there is a servo motor.
 
@@ -39,8 +39,15 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 
 ![image](https://user-images.githubusercontent.com/42865536/49461463-c7843000-f819-11e8-97f2-29bffc32823d.png)
                                                       
-                                      CONCEPT 3      **Fig 03**
+                                      CONCEPT 3      **Fig 3**
 
 ![image](https://user-images.githubusercontent.com/42865536/49461500-dc60c380-f819-11e8-9111-1e8d710c2702.png)
 
+
+![image](https://user-images.githubusercontent.com/42865536/49461935-e33c0600-f81a-11e8-9c9c-91959bcdbcbb.png)
+
+                                     CONCEPT 4      **Fig 4**
+
+
+![image](https://user-images.githubusercontent.com/42865536/49461963-efc05e80-f81a-11e8-95fe-208bc0920efd.png)
 
