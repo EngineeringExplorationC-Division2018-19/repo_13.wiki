@@ -22,3 +22,11 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 **2.6 Morphological chart by exploring the other alternative means of achieving the sub functions:-**
 
 ![image](https://user-images.githubusercontent.com/42865536/49460617-c225e600-f817-11e8-8710-123b34bb4355.png)
+
+
+![image](https://user-images.githubusercontent.com/42865536/49460711-02856400-f818-11e8-8600-5e839c9a0497.png)
+
+                                                     **Fig 1**
+
+**Concept 1** is robot which runs on Bluetooth , movement of the robot can be done by DC motor , and the robot stores the sand and designs when the command is given for flowing of sand there is a servo motor.
+
