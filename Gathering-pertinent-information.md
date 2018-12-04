@@ -16,32 +16,34 @@ This Beach robot can autonomously fill a 30-square-foot area of sand with images
 
 ![image](https://user-images.githubusercontent.com/42865536/49452160-a49c5080-f806-11e8-9347-d69b04fd8608.png)
 
+
 **Materials Required**
 
 ![image](https://user-images.githubusercontent.com/42865536/49452386-1e343e80-f807-11e8-9716-25393fe6bc1e.png)
 
-DC motor
+**DC motor**
 
 ![image](https://user-images.githubusercontent.com/42865536/49452496-4e7bdd00-f807-11e8-8756-1f6f18ba3168.png)
 
-Bluetooth
+**Bluetooth**
 
 ![image](https://user-images.githubusercontent.com/42865536/49452597-7c612180-f807-11e8-88ff-1adfd2478313.png)
 
-L298 Driver
+**L298 Driver**
 
 ![image](https://user-images.githubusercontent.com/42865536/49453125-85062780-f808-11e8-9a19-ee1c63c1ba4a.png)
 
 
-Arduino Mega 2560
+**Arduino Mega 2560**
 
 ![image](https://user-images.githubusercontent.com/42865536/49453106-7ae42900-f808-11e8-8297-e539a689e27a.png)
 
-Wires
+**Wires**
 
 ![image](https://user-images.githubusercontent.com/42865536/49453321-e6c69180-f808-11e8-8331-2bcd258756fc.png)
 
-Pulleys
+**Pulleys**
+
 
 
 
