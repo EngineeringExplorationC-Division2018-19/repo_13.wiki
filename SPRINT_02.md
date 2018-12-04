@@ -6,3 +6,9 @@ In this sprint we introduce flap mechanism which is basically works on servo mot
 ****FLOW CHART**** 
 
 
+![image](https://user-images.githubusercontent.com/42865536/49466013-fce24b00-f824-11e8-8a62-012b35bb9063.png)
+
+
+****BILL OF MATERIALS****
+
+
