@@ -36,3 +36,14 @@
 
 ****Step 3.Component hierarchy :-****
 
+![image](https://user-images.githubusercontent.com/42865536/49463270-03b98f80-f81e-11e8-9cb5-4591b3eceb4d.png)
+
+
+****03. Interactions between sub system****
+
+01. Material Interactions : sand that flow from one sub system to another.
+
+02.Energy Interactions: energies that must be transmitted between sub systems.
+
+03.Data interaction : Bluetooth signal that must be processed from one system to next.
+ 
