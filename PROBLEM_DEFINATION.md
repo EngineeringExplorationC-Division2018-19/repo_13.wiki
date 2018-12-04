@@ -11,10 +11,9 @@ Identify clients objectives
 ![image](https://user-images.githubusercontent.com/42865536/49449254-82073900-f800-11e8-9bd8-f7602d2d9021.png)
 
 Prioritize the identified design objectives:-
-
 Priority among various objectives is set through a technique called Pair – Wise comparison chart (PCC)
 
-
+![image](https://user-images.githubusercontent.com/42865536/49449530-1a9db900-f801-11e8-9316-5d305dfdb0ed.png)
 
 
 
