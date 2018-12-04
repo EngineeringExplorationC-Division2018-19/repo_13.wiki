@@ -30,3 +30,7 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 
 **Concept 1** is robot which runs on Bluetooth , movement of the robot can be done by DC motor , and the robot stores the sand and designs when the command is given for flowing of sand there is a servo motor.
 
+![image](https://user-images.githubusercontent.com/42865536/49461015-bb4ba300-f818-11e8-9a6d-94dc2d541c7c.png)
+
+                                                     ** Fig 2**
+![image](https://user-images.githubusercontent.com/42865536/49461142-0bc30080-f819-11e8-8e04-bc7168012239.png)
