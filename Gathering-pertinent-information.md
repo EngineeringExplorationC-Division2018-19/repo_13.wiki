@@ -39,6 +39,7 @@ Arduino Mega 2560
 
 Wires
 
+![image](https://user-images.githubusercontent.com/42865536/49453321-e6c69180-f808-11e8-8331-2bcd258756fc.png)
 
 Pulleys
 
