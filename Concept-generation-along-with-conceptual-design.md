@@ -17,3 +17,6 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 **2.5 Glass box representation**
 
 ![image](https://user-images.githubusercontent.com/42865536/49460090-8f2f2280-f816-11e8-83c3-0d2de3d51067.png)
+
+
+**2.6 Morphological chart by exploring the other alternative means of achieving the sub functions:-**
