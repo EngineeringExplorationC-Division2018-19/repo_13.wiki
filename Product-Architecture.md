@@ -16,3 +16,5 @@
 **Conceptual design:-**
 
 ![image](https://user-images.githubusercontent.com/42865536/49462585-70338f00-f81c-11e8-9e9b-adcf8695a6c3.png)
+
+****01.Creation of functional structure****
