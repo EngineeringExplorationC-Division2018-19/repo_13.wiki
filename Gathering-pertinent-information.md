@@ -30,13 +30,15 @@ Bluetooth
 
 L298 Driver
 
-https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fpandaelectronicsbd.com%2Fwp-content%2Fuploads%2F2017%2F05%2FArduino-Mega-2560-Pinout.jpg&imgrefurl=https%3A%2F%2Fpandaelectronicsbd.com%2Fshop%2Farduino-mega-2560-rev3%2F&docid=cxSAqlSGPW-bVM&tbnid=jzDlnOguUqLRIM%3A&vet=10ahUKEwiWgsWiv4bfAhWbT30KHbydDYEQMwhsKAQwBA..i&w=3332&h=2116&bih=657&biw=1366&q=arduino%20mega&ved=0ahUKEwiWgsWiv4bfAhWbT30KHbydDYEQMwhsKAQwBA&iact=mrc&uact=8
+![image](https://user-images.githubusercontent.com/42865536/49453125-85062780-f808-11e8-9a19-ee1c63c1ba4a.png)
+
 
 Arduino Mega 2560
 
 ![image](https://user-images.githubusercontent.com/42865536/49453106-7ae42900-f808-11e8-8297-e539a689e27a.png)
 
 Wires
+
 
 Pulleys
 
