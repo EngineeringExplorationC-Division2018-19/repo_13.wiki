@@ -1,0 +1,8 @@
+****Sprint Planning****
+
+In this sprint we introduce flap mechanism which is basically works on servo motor. we will attach one small acrylic sheet piece on the servo and control it by using arduino with the rotation of 90 degree.when flap on 0 degree then only sand will be flowed down and when flap will be 90 degree then the sand will be stopped.this sprint does't contains 3D design because 3D design part is to lengthy. and not that much proper design will be created.and this sprint also contains attachment of container. and giving the base support to the acrylic sheet. 
+
+
+****FLOW CHART**** 
+
+
