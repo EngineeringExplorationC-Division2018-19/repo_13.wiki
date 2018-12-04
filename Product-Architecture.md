@@ -24,3 +24,15 @@
 
 ****Step 2. Clustering of associated functions and sub-functions into module chunks****
 
+![image](https://user-images.githubusercontent.com/42865536/49462982-68c0b580-f81d-11e8-85a4-c3903b72ec98.png)
+
+
+**Sub system 01.base and motors set up for movement**
+
+**Sub system 02.coding and movement**
+
+**Sub system 03.Communication**
+
+
+****Step 3.Component hierarchy :-****
+
