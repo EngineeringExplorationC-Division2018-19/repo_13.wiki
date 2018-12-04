@@ -38,8 +38,6 @@ https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fnaturesanctum.com%2Fwp-cont
 
 Wires
 
-https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fwww.woodparts.ca%2Fmedia%2FTP-1%2520WOODEN%2520PULLEY%2520FOR%2520TOYS.jpg&imgrefurl=https%3A%2F%2Fwww.woodparts.ca%2Fproduct5054.html&docid=XfjRpnptJGbTVM&tbnid=DxxvDUEp8ajRkM%3A&vet=10ahUKEwi267Tlv4bfAhVIXisKHRQ1C2oQMwg9KAAwAA..i&w=504&h=400&bih=657&biw=1366&q=pulleys%20wooden&ved=0ahUKEwi267Tlv4bfAhVIXisKHRQ1C2oQMwg9KAAwAA&iact=mrc&uact=8
-
 Pulleys
 
 
