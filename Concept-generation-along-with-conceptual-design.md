@@ -2,3 +2,6 @@
 
 Customer having a sand drawing machine which make sand drawing perfectly without any mistakes and the machine can be portable. And the sand drawing machine makes many designs on plane surface.
 
+![image](https://user-images.githubusercontent.com/42865536/49459486-298e6680-f815-11e8-9770-3c0feeba7057.png)
+
+**Functional structure**
