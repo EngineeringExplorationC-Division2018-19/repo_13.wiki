@@ -52,19 +52,19 @@ This Beach robot can autonomously fill a 30-square-foot area of sand with images
 **ITEMS REQUIRED**
 
 
-12 v DC motors(2) 60 rpm
-Bluetooth 
-L298 motor driver module
-Arduino mega
-Wires(45 m)
-Pulley(8)
-Glue tape
-Servo motor 
-L clamp
-Aluminum sheets
-Battery(12 v)
-Metal sheets 
-Wires(for connections)
+12 v DC motors(2) 60 rpm,
+Bluetooth,
+L298 motor driver module,
+Arduino mega,
+Wires(45 m),
+Pulley(8),
+Glue tape,
+Servo motor,
+L clamp,
+Aluminum sheets,
+Battery(12 v),
+Metal sheets, 
+Wires(for connections).
 
 
 
