@@ -20,3 +20,5 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 
 
 **2.6 Morphological chart by exploring the other alternative means of achieving the sub functions:-**
+
+![image](https://user-images.githubusercontent.com/42865536/49460617-c225e600-f817-11e8-8710-123b34bb4355.png)
