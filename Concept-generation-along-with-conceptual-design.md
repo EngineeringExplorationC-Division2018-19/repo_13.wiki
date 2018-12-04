@@ -10,3 +10,9 @@ Customer having a sand drawing machine which make sand drawing perfectly without
 
 
 **2.4 Outputs of the system and black box diagram**
+
+
+![image](https://user-images.githubusercontent.com/42865536/49460043-732b8100-f816-11e8-98de-a33622d51557.png)
+
+**2.5 Glass box representation**
+
