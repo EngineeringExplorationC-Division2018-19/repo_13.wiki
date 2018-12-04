@@ -34,7 +34,7 @@ https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fpandaelectronicsbd.com%2Fwp
 
 Arduino Mega 2560
 
-https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fnaturesanctum.com%2Fwp-content%2Fuploads%2F2018%2F05%2Fwires.jpg&imgrefurl=https%3A%2F%2Fnaturesanctum.com%2Fproduct%2Fwires%2F&docid=BkKQYInNA88dIM&tbnid=9SgZVWXCye9BUM%3A&vet=10ahUKEwiD16nBv4bfAhUXU30KHWvnDjYQMwiaASglMCU..i&w=500&h=252&bih=657&biw=1366&q=wires&ved=0ahUKEwiD16nBv4bfAhUXU30KHWvnDjYQMwiaASglMCU&iact=mrc&uact=8
+![image](https://user-images.githubusercontent.com/42865536/49453106-7ae42900-f808-11e8-8297-e539a689e27a.png)
 
 Wires
 
