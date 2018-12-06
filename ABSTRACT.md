@@ -13,4 +13,12 @@ and for that Rangoli making bot is easiest solution.this bot is cost efficient a
 01.movement of container can be done by 2 dc motor and dc motor rotates the pulleys and from that X and Y axis movement can be done.
 
 02.opening and closing flap in this mechanism flap is attached to the servo motor and when servo motor will rotate that time the flap will be open and closed,
+
+
+
+
+working of sand art project
+
+
+https://www.youtube.com/watch?v=_axuQUEA4Yw&feature=youtu.be
  
